@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./profile.jpeg" width="180" alt="Toluwalase Oyafemi" style="border-radius: 50%;" />
-</p>
-
 <!-- Header / Intro -->
 # Hi there, I'm Toluwalase Oyafemi 👋
 
